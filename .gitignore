@@ -18,8 +18,6 @@ pnpm-debug.log*
 
 
 # environment variables
-.env
-.env.production
 
 # macOS-specific files
 .DS_Store
@@ -96,11 +94,9 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variable files
-.env
 .env.development.local
 .env.test.local
 .env.production.local
-.env.local
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -155,3 +151,7 @@ dist
 # i18next
 src/pages/en
 src/pages/ja
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
